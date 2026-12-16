@@ -22,7 +22,8 @@ const CATEGORIES = {
     { name: "Business", icon: "🏪" },
     { name: "Gift", icon: "🎁" },
     { name: "Investment", icon: "📈" },
-    { name: "Other", icon: "💰" }
+    { name: "Other", icon: "💰" },
+    { name: "Bank", icon: "💰" }
   ]
 };
 
