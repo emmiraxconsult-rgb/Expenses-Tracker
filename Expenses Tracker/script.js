@@ -15,7 +15,7 @@ const CATEGORIES = {
     { name: "Education", icon: "📚" },
     { name: "Entertainment", icon: "🎬" },
     { name: "Rent", icon: "🏠" },
-    { name: "Shopping", icon: "💰" }
+    { name: "Siblings", icon: "💰" }
     { name: "Other", icon: "📦" }
   ],
   income: [
