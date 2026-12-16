@@ -38,7 +38,7 @@
   --expense-bg: #fdeaeb;       /* light red background for expense badges/icons */
 
   /* RED BALANCE CARD: the two colours of the red gradient. */
-  --balance-from: #ef4444;     /* gradient start (bright red) */
+  --balance-from: #FFA500;     /* gradient start (bright red) */
   --balance-to: #b91c1c;       /* gradient end (deep red) */
   --balance-negative-to: #7f1d1d; /* even darker red used if balance goes below zero */
 
