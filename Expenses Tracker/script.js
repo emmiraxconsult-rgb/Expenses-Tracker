@@ -3,7 +3,7 @@
 /* ===== Configuration ===== */
 const STORAGE_KEY = "expenseTracker.transactions";
 const THEME_KEY = "expenseTracker.theme";
-const CURRENCY = { locale: "en-NG", code: "NGN" };
+const CURRENCY = { locale: "en-USD", code: "USD" };
 
 const CATEGORIES = {
   expense: [
