@@ -1,0 +1,4 @@
+# Static HTML/CSS/JS site with no build step.
+# The site's files live in the "Expenses Tracker" folder, so that folder is published as-is.
+[build]
+  publish = "Expenses Tracker"
